@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: serif;
+}
+
+body {
+  background: #0c0c0c;
+  color: #f5f5f5;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.logo {
+  color: gold;
+}
+
+.navbar a {
+  color: gold;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+background: url("images/hero.jpg") center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-gold {
+  background: gold;
+  color: black;
+  padding: 12px 25px;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+.products {
+  padding: 40px;
+}
+
+.product-page {
+  padding: 40px;
+}
